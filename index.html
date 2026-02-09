@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcel Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar_inner">
+                <a href="#" class="brand" aria-label="Marcel Richi logo">
+                    <span>Marcel</span>
+                </a>
+                <nav class="sidebar_nav" aria-label="Primary">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#works" class="nav-link">Works</a>
+                    <a href="#blogs" class="nav-link">Blogs</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <div class="sidebar_social">
+                    <a href="#" aria-label="Facebook"><span>Fc</span></a>
+                    <a href="#" aria-label="TikTok"><span>Tik</span></a>
+                    <a href="#" aria-label="Youtube"><span>Yt</span></a>
+                </div>
+                <div class="sidebar_footer">
+                    Copyright@2024 MarcelRichi <br>
+                    All Right Reserved
+                </div>
+            </div>
+        </aside>
+
+        <button class="mobile_menu" id="mobile_menu" aria-label="Toggle menu">
+            <span class="mobile_menu_line"></span>
+            <span class="mobile_menu_line"></span>
+            <span class="mobile_menu_line"></span>
+            <span class="sr_only">Menu</span>
+        </button>
+
+        <main class="main_content">
+            <section id="home" class="section_hero section">
+                <div class="hero_background" aria-hidden="true">
+                    <span class="hero_orb hero_orb_one"></span>
+                    <span class="hero_orb hero_orb_two"></span>
+                    <span class="hero_grid"></span>
+                </div>
+                <div class="hero_content" data-animate="fade_true">
+                    <p class="section_label">Home</p>
+                    <h1 class="hero_title">Mon nom est <span>Marcel Richi</span></h1>
+                    <p class="hero_subtitle" style="animation-delay: 0.1s;">Product Designer based in Bénin</p>
+                    <div class="hero_actions">
+                        <a href="#contact" class="button button_primary">let's talk with me <span aria-hidden="true">¤</span></a>
+                    </div>
+                    <div class="hero_meta">
+                        <div class="hero_meta_items"><span class="hero_meta_icon">📞</span><span>+229 XX XX XX XX</span></div>
+                        <div class="hero_meta_items"><span class="hero_meta_icon">✉️</span><span>marcu248@gmail.com</span></div>
+                    </div>
+                </div>
+                <div class="hero_visual">
+                    <div class="hero_img_wrapper">
+                        <img src="img/tof.jpg" alt="une photo de moi">
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section about_section">
+                <div class="section_content">
+                    <p class="section_label">About</p>
+                    <h2 class="section_title">About Me</h2>
+                    <div class="about_content">
+                        <div class="about_text">
+                            <p>I'm a passionate Product Designer with experience in creating user-centered digital products.</p>
+                            <div class="about_stats">
+                                <div class="stat_item"><span class="stat_number">3+</span><span class="stat_label">Years Experience</span></div>
+                                <div class="stat_item"><span class="stat_number">50+</span><span class="stat_label">Projects Completed</span></div>
+                                <div class="stat_item"><span class="stat_number">30+</span><span class="stat_label">Happy Clients</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services" class="section services_section">
+                <div class="section_content">
+                    <p class="section_label">Services</p>
+                    <h2 class="section_title">What I Do</h2>
+                    <div class="services_grid">
+                        <div class="service_card">
+                            <div class="service_icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Creating intuitive and beautiful user interfaces.</p>
+                        </div>
+                        <div class="service_card">
+                            <div class="service_icon">📱</div>
+                            <h3>Product Design</h3>
+                            <p>Designing digital products from concept to launch.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section contact_section">
+                <div class="section_content">
+                    <p class="section_label">Contact</p>
+                    <h2 class="section_title">Get In Touch</h2>
+                    <div class="contact_content">
+                        <form onsubmit="envoyerWhatsApp(); return false;" class="contact_form">
+                            <div class="form_group">
+                                <input type="text" id="nom" placeholder="Your Name" required>
+                            </div>
+                            <div class="form_group">
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form_group">
+                                <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="button button_primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
